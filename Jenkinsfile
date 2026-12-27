@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     environment {
-        IMAGE_NAME = 'alpha212/frontend'         // remplacer par <votre_user_dockerhub>/frontend
+        IMAGE_NAME = 'localhost:5000/frontend'         // remplacer par <votre_user_dockerhub>/frontend
     }
 
     stages {
